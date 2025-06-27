@@ -8,7 +8,7 @@ const UpdateTip = () => {
   const { id } = useParams();
 
   useEffect(() => {
-    fetch(`http://localhost:3000/gardentips/${id}`)
+    fetch(`https://garden-server-xi.vercel.app/gardentips/${id}`)
       .then((res) => res.json())
       .then((data) => {
         setTip(data);
@@ -25,7 +25,7 @@ const UpdateTip = () => {
       category: form.category.value,
     };
 
-    fetch(`http://localhost:3000/gardentips/${id}`, {
+    fetch(`https://garden-server-xi.vercel.app/gardentips/${id}`, {
       method: "PUT", // Fixed syntax here: method should be a key-value pair with colon
       headers: {
         "Content-Type": "application/json", // Fixed syntax here: key-value pair, and correct header capitalization

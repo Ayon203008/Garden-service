@@ -8,7 +8,7 @@ const BrowseTipsTable = () => {
   const [selectedDifficulty, setSelectedDifficulty] = useState('');
 
   useEffect(() => {
-    fetch("http://localhost:3000/gardentips")
+    fetch("https://garden-server-xi.vercel.app/gardentips")
       .then((res) => res.json())
       .then((data) => {
         setTips(data);

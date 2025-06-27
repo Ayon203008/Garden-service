@@ -12,7 +12,7 @@ const MyTips = () => {
 
   useEffect(() => {
     if (!user?.email) return; 
-    fetch(`http://localhost:3000/gardentips?email=${user.email}`)
+    fetch(`https://garden-server-xi.vercel.app/gardentips?email=${user.email}`)
       .then((res) => res.json())
       .then((data) => {
         setTip(data);
@@ -32,7 +32,7 @@ const MyTips = () => {
       confirmButtonText: "Yes, delete it!",
     }).then((result) => {
       if (result.isConfirmed) {
-        fetch(`http://localhost:3000/gardentips/${id}`, {
+        fetch(`https://garden-server-xi.vercel.app/gardentips/${id}`, {
           method: "DELETE",
         })
           .then((res) => res.json())

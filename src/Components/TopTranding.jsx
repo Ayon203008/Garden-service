@@ -10,7 +10,7 @@ const TopTranding = () => {
     const [loading,setLoading]= useState(false)
 
     useEffect(()=>{
-        fetch('http://localhost:3000/tips')
+        fetch('https://garden-server-xi.vercel.app/tips')
         .then(res=>res.json())
         .then(data=>{
             setTips(data)

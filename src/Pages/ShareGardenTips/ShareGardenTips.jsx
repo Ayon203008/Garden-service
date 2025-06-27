@@ -6,7 +6,7 @@ const ShareGardenTips = () => {
     const form = e.target;
     const formData = new FormData(form)
     const newFormData = Object.fromEntries(formData.entries())
-    fetch('http://localhost:3000/gardentips',{
+    fetch('https://garden-server-xi.vercel.app/gardentips',{
         method:"POST",
         headers:{
             'content-type':'application/json'

@@ -11,7 +11,7 @@ const ExploreGarden = () => {
 
 
   useEffect(()=>{
-    fetch('http://localhost:3000/gardener')
+    fetch('https://garden-server-xi.vercel.app/gardener')
     .then(res=>res.json())
     .then(data=>{
       setgardener(data)

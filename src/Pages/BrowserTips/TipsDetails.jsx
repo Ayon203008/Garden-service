@@ -7,7 +7,7 @@ const TipsDetails = () => {
   const [tip, setTip] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/gardentips/${id}`)
+    fetch(`https://garden-server-xi.vercel.app/gardentips/${id}`)
       .then((res) => res.json())
       .then((data) => {
         setTip(data);

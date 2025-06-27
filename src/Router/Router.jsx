@@ -28,7 +28,7 @@ export const router = createBrowserRouter([
         index:true,
         Component:Home,
         path:'/',
-        loader:()=>fetch('http://localhost:3000/gardener/top')
+        loader:()=>fetch('https://garden-server-xi.vercel.app/gardener/top')
     },
     {
         path:'/register',
